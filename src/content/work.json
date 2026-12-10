@@ -1,9 +1,30 @@
 [
 	{
 		"id": 1,
-		"duration": "2024 - present",
-		"company": "Astro Community",
-		"title": "Astro Theme",
-		"description": "Existing as an Astro theme for anyone to use."
+		"duration": "2025 - present",
+		"company": "Freelance",
+		"title": "IT & 3D Artist",
+		"description": "IT help, hardware builds and troubleshooting, plus 3D modeling and photography for clients."
+	},
+	{
+		"id": 2,
+		"duration": "2025 - present",
+		"company": "Société MGD (Montreal Game Developers non-profit)",
+		"title": "Co-founder & Technical Coordinator (volunteer)",
+		"description": "Runs Google Workspace, the custom domain, DNS and email; helps organize community events like Expo Jeu and game jams."
+	},
+	{
+		"id": 3,
+		"duration": "May - Aug 2022",
+		"company": "Employment and Social Development Canada (ESDC)",
+		"title": "IT Support Technician",
+		"description": "Front-line Windows support, Active Directory accounts/passwords/permissions, SharePoint 2016 to Online migration, SOPs and video tutorials."
+	},
+	{
+		"id": 4,
+		"duration": "2020 - 2021",
+		"company": "Freelance",
+		"title": "Playtester",
+		"description": "Paid playtests of pre-release Ubisoft content (Rainbow Six Mobile, an Assassin's Creed VR title) and a co-op VR shooter."
 	}
 ]

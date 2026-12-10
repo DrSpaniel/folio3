@@ -20,8 +20,8 @@ const config = defineConfig({
 			name: 'Daniel Gonzalez!',
 			openGraph: {
 				home: {
-					title: "Daniel Gonzalez loves video games!",
-					description: 'Check my stuff out :-)',
+					title: "Daniel Gonzalez – IT, hardware & game dev",
+					description: 'Montreal IT & hardware tech and game developer. Projects, game jams and more.',
 				},
 				blog: {
 					title: 'Blog',

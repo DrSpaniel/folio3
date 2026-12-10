@@ -3,17 +3,24 @@
 		"id": 1,
 		"icon": {
 			"type": "lucide",
-			"name": "cake"
+			"name": "earth"
 		},
-		"text": "23 rotations around the sun"
+		"text": "Montreal, Canada"
 	},
 	{
 		"id": 2,
 		"icon": {
 			"type": "lucide",
-			"name": "earth"
+			"name": "cpu"
 		},
-		"type": "lucide",
-		"text": "Human from Montreal, Canada"
+		"text": "IT, hardware & game dev"
+	},
+	{
+		"id": 3,
+		"icon": {
+			"type": "lucide",
+			"name": "languages"
+		},
+		"text": "English · Español · Français"
 	}
 ]

@@ -3,13 +3,31 @@
 		"id": 1,
 		"icon": {
 			"type": "lucide",
+			"name": "linkedin"
+		},
+		"text": "LinkedIn",
+		"link": "https://www.linkedin.com/in/daniel-gonzalez-7593b81a4/"
+	},
+	{
+		"id": 2,
+		"icon": {
+			"type": "lucide",
 			"name": "github"
 		},
 		"text": "GitHub!",
 		"link": "https://github.com/drspaniel"
 	},
 	{
-		"id": 2,
+		"id": 3,
+		"icon": {
+			"type": "lucide",
+			"name": "gamepad-2"
+		},
+		"text": "itch.io",
+		"link": "https://drspaniel.itch.io/"
+	},
+	{
+		"id": 4,
 		"icon": {
 			"type": "lucide",
 			"name": "youtube"
@@ -18,7 +36,7 @@
 		"link": "https://www.youtube.com/@DoctorSpaniel"
 	},
 	{
-		"id": 4,
+		"id": 5,
 		"icon": {
 			"type": "lucide",
 			"name": "mail"

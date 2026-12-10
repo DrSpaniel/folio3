@@ -68,6 +68,21 @@ function withBase(target: string) { return `${basePath}${target}`; }
 		</Card>
 		<Card>
 			<div class="header-container">
+				<Icon type='lucide' name="briefcase" width={24} height={24} class='glow-icon' />
+				<h2>Experience</h2>
+			</div>
+			<div class="content-container">
+				{workExperience.sort((a, b) => a.data.id - b.data.id).map((job) => (
+					<div class="post-container">
+						<h3 class="project-title">{job.data.title}</h3>
+						<span class="post-date">{job.data.company} · {job.data.duration}</span>
+						<span class="project-desc">{job.data.description}</span>
+					</div>
+				))}
+			</div>
+		</Card>
+		<Card>
+			<div class="header-container">
 				<Icon type='lucide' name="folder-git" width={24} height={24} class='glow-icon' />
 				<h2><a href={withBase('/projects')} class="section-link">Latest Projects</a></h2>
 			</div>
